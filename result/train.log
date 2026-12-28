@@ -1,0 +1,64 @@
+[B_plain] 配方 B 输入 plain 输入维度 390 seeds=10 dropout=0.6 lr=0.0003 epochs=100
+    B_plain seed 2026 done
+    B_plain seed 2027 done
+    B_plain seed 2028 done
+    B_plain seed 2029 done
+    B_plain seed 2030 done
+    B_plain seed 2031 done
+    B_plain seed 2032 done
+    B_plain seed 2033 done
+    B_plain seed 2034 done
+    B_plain seed 2035 done
+  B_plain: 10 个种子，来源 本次训练
+[B_semantic] 配方 B 输入 semantic 输入维度 902 seeds=10 dropout=0.6 lr=0.0003 epochs=100
+    B_semantic seed 2026 done
+    B_semantic seed 2027 done
+    B_semantic seed 2028 done
+    B_semantic seed 2029 done
+    B_semantic seed 2030 done
+    B_semantic seed 2031 done
+    B_semantic seed 2032 done
+    B_semantic seed 2033 done
+    B_semantic seed 2034 done
+    B_semantic seed 2035 done
+  B_semantic: 10 个种子，来源 本次训练
+[B2_plain] 配方 B2 输入 plain 输入维度 390 seeds=5 dropout=0.6 lr=0.0001 epochs=200
+    B2_plain seed 2026 done
+    B2_plain seed 2027 done
+    B2_plain seed 2028 done
+    B2_plain seed 2029 done
+    B2_plain seed 2030 done
+  B2_plain: 5 个种子，来源 本次训练
+[B2_semantic] 配方 B2 输入 semantic 输入维度 902 seeds=5 dropout=0.6 lr=0.0001 epochs=200
+    B2_semantic seed 2026 done
+    B2_semantic seed 2027 done
+    B2_semantic seed 2028 done
+    B2_semantic seed 2029 done
+    B2_semantic seed 2030 done
+  B2_semantic: 5 个种子，来源 本次训练
+[D_plain] 配方 D 输入 plain 输入维度 390 seeds=10 dropout=0.4 lr=0.001 epochs=100
+    D_plain seed 2026 done
+    D_plain seed 2027 done
+    D_plain seed 2028 done
+    D_plain seed 2029 done
+    D_plain seed 2030 done
+    D_plain seed 2031 done
+    D_plain seed 2032 done
+    D_plain seed 2033 done
+    D_plain seed 2034 done
+    D_plain seed 2035 done
+  D_plain: 10 个种子，来源 本次训练
+[D_semantic] 配方 D 输入 semantic 输入维度 902 seeds=10 dropout=0.4 lr=0.001 epochs=100
+    D_semantic seed 2026 done
+    D_semantic seed 2027 done
+    D_semantic seed 2028 done
+    D_semantic seed 2029 done
+    D_semantic seed 2030 done
+    D_semantic seed 2031 done
+    D_semantic seed 2032 done
+    D_semantic seed 2033 done
+    D_semantic seed 2034 done
+    D_semantic seed 2035 done
+  D_semantic: 10 个种子，来源 本次训练
+提交文件已生成: result/submission.csv
+train exit=0

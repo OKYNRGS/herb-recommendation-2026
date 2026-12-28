@@ -1,0 +1,146 @@
+{
+  "method": "多层感知机集成（三种配方各有多热输入与名称语义输入两类成员，同配方合并，权重 1.0 / 0.75 / 0.3）加大模型知识表融合：最终分数 = 集成分数 + 知识项，只调整训练标签中出现过的药材；知识项按记录类别定（普通记录 0.012 × 核对分，症状集未出现时再加 0.06 × 逐组处方分；富集记录用原始分，症状集未出现 0.12 再加 0.02 × 逐组处方分、出现 1–30 次 0.12、31 次以上不融合）",
+  "members": {
+    "B_plain": {
+      "recipe": "B",
+      "view": "plain",
+      "seeds": 10,
+      "loss": "none_mean",
+      "source": "本次训练"
+    },
+    "B_semantic": {
+      "recipe": "B",
+      "view": "semantic",
+      "seeds": 10,
+      "loss": "mean",
+      "source": "本次训练"
+    },
+    "B2_plain": {
+      "recipe": "B2",
+      "view": "plain",
+      "seeds": 5,
+      "loss": "none_mean",
+      "source": "本次训练"
+    },
+    "B2_semantic": {
+      "recipe": "B2",
+      "view": "semantic",
+      "seeds": 5,
+      "loss": "mean",
+      "source": "本次训练"
+    },
+    "D_plain": {
+      "recipe": "D",
+      "view": "plain",
+      "seeds": 10,
+      "loss": "none_mean",
+      "source": "本次训练"
+    },
+    "D_semantic": {
+      "recipe": "D",
+      "view": "semantic",
+      "seeds": 10,
+      "loss": "mean",
+      "source": "本次训练"
+    }
+  },
+  "views": {
+    "plain": {
+      "min_count": null,
+      "scale": 0.0
+    },
+    "semantic": {
+      "min_count": 1,
+      "scale": 3.0
+    }
+  },
+  "loss": {
+    "plain": "none_mean",
+    "semantic": "mean"
+  },
+  "ensemble": [
+    [
+      [
+        "B_plain",
+        "B_semantic"
+      ],
+      1.0
+    ],
+    [
+      [
+        "B2_plain",
+        "B2_semantic"
+      ],
+      0.75
+    ],
+    [
+      [
+        "D_plain",
+        "D_semantic"
+      ],
+      0.3
+    ]
+  ],
+  "knowledge": {
+    "lam_n": 0.012,
+    "lam_ue": 0.12,
+    "lam_se": 0.12,
+    "lam_rec_n": 0.06,
+    "lam_rec_e": 0.02,
+    "rare_max": 30,
+    "enr_min_test": 40,
+    "enr_ratio": 2.0,
+    "table_sha256": "7166c94e6cf675e78c78712cb582022b22409b422596186fded0ce41c3ff9c26",
+    "table_pairs": {
+      "forward": 5820,
+      "lens_forward": 8152,
+      "record_prescriptions": 1787
+    },
+    "raw_sha256": "1f39711add9fc653b6d6c4a53cc66833e30aa2ceb4fb8a095e79cbe3ce414262",
+    "enriched_symptoms": [
+      "食欲不振",
+      "头晕",
+      "健忘",
+      "腹泻",
+      "心悸",
+      "畏寒",
+      "胸闷",
+      "嗳气",
+      "多梦",
+      "胃痛",
+      "四肢麻木",
+      "疲乏",
+      "小儿抽动",
+      "经期延长",
+      "皮肤红斑",
+      "肛门疼痛",
+      "经间期出血",
+      "乳房红肿",
+      "小儿紫癜",
+      "口腻",
+      "小儿多动",
+      "乳房肿块",
+      "善疑",
+      "头皮麻木",
+      "胞睑肿胀",
+      "体臭",
+      "朱砂掌",
+      "夏季热"
+    ],
+    "test_records_per_rule": {
+      "E|1-30": 323,
+      "E|31+": 102,
+      "E|unseen|prescription": 521,
+      "N|1-30": 1195,
+      "N|31+": 3925,
+      "N|unseen|prescription": 687
+    }
+  },
+  "hidden": 1024,
+  "batch_size": 256,
+  "weight_decay": 0.01,
+  "seed_offset": 2026,
+  "n_train": 27012,
+  "n_test": 6753,
+  "device": "cuda"
+}

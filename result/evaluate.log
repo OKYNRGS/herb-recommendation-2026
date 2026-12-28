@@ -1,0 +1,21 @@
+[边界 20259] 训练 20259 条，验证 6753 条；每个成员 3 个种子
+  B_plain 完成
+  B_semantic 完成
+  B2_plain 完成
+  B2_semantic 完成
+  D_plain 完成
+  D_semantic 完成
+  基线 F1 0.22904（加权 0.22318）| 统一权重规则：不加权 +0.00075，加权 +0.00147 | 按类别规则：不加权 +0.00150 ±0.00054，加权 +0.00371，相对统一权重规则 +0.00075 ±0.00031（加权 +0.00224）
+  按规则（记录数 / 统一权重规则差 / 按类别规则差，单位 1e-4）：E|1-30 58 / -44.3 / +20.8；E|31+ 48 / +0.0 / +0.0；E|unseen|prescription 174 / +114.0 / +208.8；N|1-30 1408 / +2.8 / +2.8；N|31+ 4174 / +5.9 / +5.9；N|unseen|prescription 891 / +5.1 / +39.4
+  未见药：26 味、32 次、31 条记录；第 5 名比最好的未见药高 6.84（中位数）；{"offset_1.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "offset_2.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "offset_3.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "force_top": {"records_changed": 5, "unseen_hits": 0, "displaced_hits": 1}}
+[边界 21610] 训练 21610 条，验证 5402 条；每个成员 3 个种子
+  B_plain 完成
+  B_semantic 完成
+  B2_plain 完成
+  B2_semantic 完成
+  D_plain 完成
+  D_semantic 完成
+  基线 F1 0.23331（加权 0.22655）| 统一权重规则：不加权 +0.00173，加权 +0.00345 | 按类别规则：不加权 +0.00236 ±0.00063，加权 +0.00463，相对统一权重规则 +0.00063 ±0.00037（加权 +0.00118）
+  按规则（记录数 / 统一权重规则差 / 按类别规则差，单位 1e-4）：E|1-30 48 / +24.0 / +134.1；E|31+ 31 / +0.0 / +0.0；E|unseen|prescription 123 / +89.3 / +166.5；N|1-30 1074 / +0.5 / +0.5；N|31+ 3413 / +20.6 / +20.6；N|unseen|prescription 713 / +15.0 / +42.0
+  未见药：16 味、17 次、17 条记录；第 5 名比最好的未见药高 6.84（中位数）；{"offset_1.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "offset_2.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "offset_3.0": {"records_changed": 0, "unseen_hits": 0, "displaced_hits": 0}, "force_top": {"records_changed": 4, "unseen_hits": 0, "displaced_hits": 0}}
+结果已写入 result/evaluation.json
